@@ -1,4 +1,4 @@
-## 👋 Hola, soy Eduardo Bravo
+## 👋 Hola, soy Eder Jahir G. Bravo
 
 **AI Engineer | Arquitecto de Software | Tech Lead**
 
