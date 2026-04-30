@@ -1,8 +1,8 @@
-## 👋 Hola, soy Eduardo Bravo
+## 👋 Hola, soy Ing. Eder Jahir Gonzlaez Bravo
 
 **AI Engineer | Arquitecto de Software | Tech Lead**
 
-Profesor en la **Universidad Autónoma de Tamaulipas** (UAT) con más de una década diseñando, construyendo y liderando soluciones de software a escala. Mi trabajo combina la investigación académica con la ingeniería práctica: desde sistemas ERP institucionales hasta experimentos con inteligencia artificial y aplicaciones IoT.
+Profesor en la **Universidad Autónoma de Tamaulipas** (UAT) años construyendo y liderando soluciones de software. Mi trabajo combina la investigación académica con la ingeniería práctica: desde sistemas ERP institucionales hasta experimentos con inteligencia artificial y aplicaciones IoT.
 
 ---
 
@@ -12,16 +12,7 @@ Profesor en la **Universidad Autónoma de Tamaulipas** (UAT) con más de una dé
 - **Arquitectura de Software** — Patrones de diseño, microservicios, sistemas escalables y mantenibles.
 - **Liderazgo Técnico (Tech Lead)** — Gestión de equipos de desarrollo, code reviews, definición de estándares y mentoría.
 - **Desarrollo Fullstack & Mobile** — Flutter, Laravel, Astro, TypeScript, C++ y más.
-- **Investigación Académica** — Doctorado en Ciencias Computacionales, enfocado en optimización y sistemas inteligentes.
-
----
-
-### 🚀 Proyectos Destacados
-
-- **Sistemas Institucionales UAT** — ERP, dashboards de asistencia y plataformas de gestión académica.
-- **Aplicaciones IoT** — Desarrollo de firmware y software para dispositivos conectados (Bluetooth, beacons).
-- **Landing Pages & Web Apps** — Soluciones modernas con Astro, React y tecnologías de vanguardia.
-- **Material Educativo Open Source** — Recursos de Flutter y desarrollo móvil utilizados por cientos de estudiantes.
+- **Investigación Académica** — Doctorado en Ciencias Computacionales.
 
 ---
 
