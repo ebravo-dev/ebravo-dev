@@ -2,7 +2,7 @@
 
 **AI Engineer | Arquitecto de Software | Tech Lead**
 
-Profesor en la **Universidad Autónoma de Tamaulipas** (UAT) con más de una década diseñando, construyendo y liderando soluciones de software a escala. Mi trabajo combina la investigación académica con la ingeniería práctica: desde sistemas ERP institucionales hasta experimentos con inteligencia artificial y aplicaciones IoT.
+Profesor en la **Universidad Autónoma de Tamaulipas** (UAT) construyendo y liderando soluciones de software a escala. Mi trabajo combina la investigación académica con la ingeniería práctica: desde sistemas ERP institucionales hasta experimentos con inteligencia artificial y aplicaciones IoT.
 
 ---
 
@@ -16,14 +16,6 @@ Profesor en la **Universidad Autónoma de Tamaulipas** (UAT) con más de una dé
 
 ---
 
-### 🚀 Proyectos Destacados
-
-- **Sistemas Institucionales UAT** — ERP, dashboards de asistencia y plataformas de gestión académica.
-- **Aplicaciones IoT** — Desarrollo de firmware y software para dispositivos conectados (Bluetooth, beacons).
-- **Landing Pages & Web Apps** — Soluciones modernas con Astro, React y tecnologías de vanguardia.
-- **Material Educativo Open Source** — Recursos de Flutter y desarrollo móvil utilizados por cientos de estudiantes.
-
----
 
 ### 🔬 Investigación
 
