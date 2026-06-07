@@ -69,9 +69,9 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ebravo-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebravo-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" height="180px" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ebravo-dev&theme=tokyonight&hide_border=true" height="180px" />
+  <img src="https://github-readme-stats.vercel.app/api?username=eder-bravo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180px" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eder-bravo&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" height="180px" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=eder-bravo&theme=tokyonight&hide_border=true" height="180px" />
 </p>
 
 ---
@@ -79,7 +79,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ebravo-dev&theme=tokyonight&no-frame=true&row=1&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=eder-bravo&theme=tokyonight&no-frame=true&row=1&column=7" />
 </p>
 
 ---
@@ -94,49 +94,49 @@
     <td align="center"><strong>⭐</strong></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ebravo-dev/sistema-administrativo">sistema-administrativo</a></td>
+    <td><a href="https://github.com/eder-bravo/sistema-administrativo">sistema-administrativo</a></td>
     <td>ERP institucional completo para gestión universitaria</td>
     <td>Blade / Laravel</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ebravo-dev/presencia">presencia</a></td>
+    <td><a href="https://github.com/eder-bravo/presencia">presencia</a></td>
     <td>Sistema de asistencia y control de presencia UAT</td>
     <td>HTML</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ebravo-dev/webpetrotekno">webpetrotekno</a></td>
+    <td><a href="https://github.com/eder-bravo/webpetrotekno">webpetrotekno</a></td>
     <td>Web corporativa para empresa de ingeniería</td>
     <td>HTML</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ebravo-dev/gymads">gymads</a></td>
+    <td><a href="https://github.com/eder-bravo/gymads">gymads</a></td>
     <td>App IoT para gestión de gimnasios y beacons</td>
     <td>C++</td>
     <td>1</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ebravo-dev/citas">citas</a></td>
+    <td><a href="https://github.com/eder-bravo/citas">citas</a></td>
     <td>Sistema de citas con calendario interactivo</td>
     <td>TypeScript</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ebravo-dev/unibus-landing">unibus-landing</a></td>
+    <td><a href="https://github.com/eder-bravo/unibus-landing">unibus-landing</a></td>
     <td>Landing page moderna con Astro</td>
     <td>Astro</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ebravo-dev/appventasrodante">appventasrodante</a></td>
+    <td><a href="https://github.com/eder-bravo/appventasrodante">appventasrodante</a></td>
     <td>App de ventas móvil para negocios</td>
     <td>JavaScript</td>
     <td>—</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/ebravo-dev/topicosprimersem2023am">topicosprimersem2023am</a></td>
+    <td><a href="https://github.com/eder-bravo/topicosprimersem2023am">topicosprimersem2023am</a></td>
     <td>Material educativo Flutter — recursos para estudiantes</td>
     <td>Dart</td>
     <td>5</td>
@@ -166,7 +166,7 @@
   <a href="mailto:ederjgb94@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/ebravo-dev">
+  <a href="https://github.com/eder-bravo">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/ebravo-tesis">
